@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo de Arte Contemporáneo - Quito</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Normalizar tamaño de iconos sociales */
+        .social .instagram-icon svg,
+        .social .facebook-icon svg,
+        .social .info-icon svg {
+            width: 22px; /* tamaño deseado */
+            height: 22px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .social .instagram-icon, .social .facebook-icon, .social .info-icon {
+            width: 28px;
+            height: 28px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .social a { text-decoration: none; color: inherit; }
+        .instagram-text, .facebook-text, .info-text { margin-left: .4rem; vertical-align: middle; display: inline-block; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <div>
+                <p class="eyebrow">Museo de Arte Contemporáneo</p>
+                <h1>Bienvenido a nuestro espacio cultural</h1>
+            </div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#historia">Historia</a>
+                <a href="#precios">Precios y Visita</a>
+                <a href="#encuesta">Encuesta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="home" class="card active">
+            <h2>Home</h2>
+            <div class="welcome-text">Bienvenidos al Centro de Arte Contemporáneo de Quito (CAC)</div>
+            <div class="content-cards">
+                <div class="content-card">
+                    <p>Ubicado en el histórico edificio del antiguo Hospital Militar, el CAC Quito es un espacio cultural y cívico dedicado a la promoción y difusión del arte contemporáneo en Ecuador. Desde su apertura en 2009, el museo se ha consolidado como un punto de encuentro para artistas, investigadores y público general interesados en las expresiones artísticas actuales.</p>
+                </div>
+                <div class="content-card">
+                    <p>En el CAC, el arte se vive como una experiencia dinámica y transformadora. Nuestras exposiciones, eventos y programas educativos buscan fomentar el diálogo entre la comunidad y las diversas manifestaciones culturales contemporáneas, promoviendo una ciudadanía activa y crítica.</p>
+                </div>
+                <div class="content-card">
+                    <p>Te invitamos a explorar nuestras salas, descubrir nuevas perspectivas y ser parte de un espacio donde la creatividad y la innovación se encuentran para reflejar la realidad y los desafíos de nuestro tiempo.</p>
+                </div>
+            </div>
+            <div class="cta-buttons">
+                <button class="cta-btn" id="show-gallery-btn">Ver Exposiciones</button>
+            </div>
+            <div class="social">
+                <a href="https://www.instagram.com/centroartequito/?hl=es-la" target="_blank" rel="noopener noreferrer" class="instagram-link" aria-label="Abrir Instagram - Centro Arte Quito">
+                    <span class="instagram-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img">
+                            <!-- fondo circular negro para más contraste -->
+                            <circle cx="12" cy="12" r="10" fill="#000" />
+                            <!-- icono blanco con trazo negro -->
+                            <g transform="translate(0,0)" fill="currentColor" stroke="#000" stroke-width="1.2">
+                                <rect x="7" y="4" width="10" height="10" rx="3" ry="3" fill="currentColor" />
+                                <circle cx="12" cy="9.5" r="3" fill="#fff" stroke="#000" stroke-width="1" />
+                                <circle cx="17.2" cy="7.2" r="0.7" fill="#fff" stroke="#000" stroke-width="0.8" />
+                            </g>
+                        </svg>
+                    </span>
+                    <span class="instagram-text">@centroartequito</span>
+                </a>
+
+                <a href="https://www.facebook.com/CentroArteQuito" target="_blank" rel="noopener noreferrer" class="facebook-link" aria-label="Abrir Facebook - Centro Arte Quito">
+                    <span class="facebook-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true">
+                            <path d="M22 12.07C22 6.48 17.52 2 11.93 2 6.34 2 2 6.48 2 12.07 2 17.1 5.66 21.19 10.44 21.96v-7.02H8.08v-2.87h2.36V9.03c0-2.33 1.39-3.6 3.52-3.6.99 0 1.99.18 1.99.18v2.18h-1.12c-1.1 0-1.44.69-1.44 1.4v1.68h2.45l-.39 2.87h-2.06V21.96C18.34 21.19 22 17.1 22 12.07z" />
+                        </svg>
+                    </span>
+                    <span class="facebook-text">CentroArteQuito</span>
+                </a>
+
+                <a href="https://www.arteinformado.com/guia/o/centro-de-arte-contemporaneo-quito-cac-quito-114373" target="_blank" rel="noopener noreferrer" class="info-link" aria-label="Mantente informado - ArteInformado">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true">
+                            <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                        </svg>
+                    </span>
+                    <span class="info-text">Mantente informado</span>
+                </a>
+            </div>
+            <img src="imagenes/entrada-museo.jpg" alt="Entrada principal del museo con iluminación moderna" />
+            <img src="imagenes/exp1.jpg" alt="Exposición exp1 en el CAC" />
+            <img src="imagenes/exp2.jpg" alt="Exposición exp2 en el CAC" />
+            <img src="imagenes/exp3.jpg" alt="Exposición exp3 en el CAC" />
+            <img src="imagenes/exp4.jpg" alt="Exposición exp4 en el CAC" />
+            <img src="imagenes/museo-antiguo.jpg" alt="Fotografía histórica del antiguo Hospital Militar de Quito" />
+        </section>
+
+        <section id="historia" class="card">
+            <h2>Historia</h2>
+            <p>Historia del Centro de Arte Contemporáneo de Quito (CAC)</p>
+            <p>El Centro de Arte Contemporáneo de Quito, conocido como CAC, abrió sus puertas el 10 de agosto de 2009. Está ubicado en el histórico edificio del antiguo Hospital Militar, en el barrio de San Juan, un espacio patrimonial que ha sido renovado para convertirse en un referente cultural de la ciudad.</p>
+            <p>Desde su inauguración, el CAC se ha dedicado a promover el arte contemporáneo en Ecuador, ofreciendo un espacio para la exhibición, investigación y difusión de las expresiones artísticas actuales. En junio de 2011, el centro pasó a formar parte de la gestión de la Fundación Museos de la Ciudad, lo que fortaleció su estructura y programación cultural.</p>
+            <p>A lo largo de más de una década, el CAC ha organizado exposiciones, talleres, eventos y proyectos que fomentan el diálogo entre artistas, la comunidad y la ciudadanía activa. Su misión es ser un espacio dinámico que refleje la diversidad cultural y los desafíos sociales a través del arte contemporáneo.</p>
+            <div class="video-container" data-video-id="ANjjqT16cio">
+                <!-- Miniatura clicable: al hacer clic se inserta el iframe con autoplay -->
+                <button class="video-thumb" aria-label="Reproducir video">
+                    <img src="https://img.youtube.com/vi/ANjjqT16cio/hqdefault.jpg" alt="Miniatura del video - CAC Quito">
+                    <span class="play-btn">▶</span>
+                </button>
+            </div>
+            <p>El edificio mismo es un testimonio de la historia de Quito, combinando la arquitectura patrimonial con la modernidad del arte actual, haciendo del CAC un lugar único donde pasado y presente se encuentran para enriquecer la experiencia cultural de sus visitantes.</p>
+            <img src="imagenes/museo-antiguo.jpg" alt="Fotografía histórica del antiguo Hospital Militar de Quito" />
+        </section>
+
+        <section id="precios" class="card">
+            <h2>Precios y Visita</h2>
+            <p>Acceso: <strong>Libre</strong> (sin costo).</p>
+            <!-- Tabla con horarios -->
+            <table class="schedule-table" style="width:100%; border-collapse:collapse; margin:0.6rem 0;">
+                <thead>
+                    <tr>
+                        <th style="text-align:left; padding:.5rem; border-bottom:2px solid rgba(0,0,0,0.06)">Día</th>
+                        <th style="text-align:left; padding:.5rem; border-bottom:2px solid rgba(0,0,0,0.06)">Horario</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding:.5rem; border-bottom:1px solid rgba(0,0,0,0.04)">Miércoles - Viernes</td>
+                        <td style="padding:.5rem; border-bottom:1px solid rgba(0,0,0,0.04)">09:00 – 16:30</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:.5rem; border-bottom:1px solid rgba(0,0,0,0.04)">Sábados - Domingos</td>
+                        <td style="padding:.5rem; border-bottom:1px solid rgba(0,0,0,0.04)">09:30 – 17:30</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Lista numerada con recomendaciones / pasos -->
+            <h3>Antes de visitar</h3>
+            <ol style="margin:0.4rem 0 1rem 1.2rem;">
+                <li>Revisa la programación en línea para exposiciones temporales.</li>
+                <li>Consulta horarios especiales en días festivos.</li>
+                <li>Llega con tiempo para recorrer las salas con calma.</li>
+            </ol>
+
+            <p>El museo funciona en el edificio del antiguo Hospital Militar en Quito.</p>
+            <p>Si necesitas más detalles o información sobre eventos especiales, visita los enlaces en la cabecera.</p>
+        </section>
+
+        <section id="galeria" class="card gallery" style="display: none;">
+            <h2>Galería de Exposiciones</h2>
+            <div class="gallery-grid">
+                <img src="imagenes/exp1.jpg" alt="Exposición exp1 en el CAC" />
+                <img src="imagenes/exp2.jpg" alt="Exposición exp2 en el CAC" />
+                <img src="imagenes/exp3.jpg" alt="Exposición exp3 en el CAC" />
+            </div>
+        </section>
+
+        <section id="encuesta" class="card" style="display: none;">
+            <h2>Encuesta</h2>
+            <form id="survey-form">
+                <fieldset>
+                    <legend>¿En qué ciudad se encuentra el museo?</legend>
+                    <label><input type="radio" name="q1" value="a"> a) Cuenca</label><br>
+                    <label><input type="radio" name="q1" value="b"> b) Quito</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>¿Cómo se llama el museo?</legend>
+                    <label><input type="radio" name="q2" value="a"> a) Museo del Deporte</label><br>
+                    <label><input type="radio" name="q2" value="b"> b) Centro de Arte Contemporáneo</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>¿La entrada al museo tiene costo?</legend>
+                    <label><input type="radio" name="q3" value="a"> a) Sí</label><br>
+                    <label><input type="radio" name="q3" value="b"> b) No</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>¿Qué tipo de arte presenta el museo?</legend>
+                    <label><input type="radio" name="q4" value="a"> a) Arte culinario</label><br>
+                    <label><input type="radio" name="q4" value="b"> b) Arte contemporáneo</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>¿En qué edificio funciona el museo?</legend>
+                    <label><input type="radio" name="q5" value="a"> a) Antiguo Hospital Militar</label><br>
+                    <label><input type="radio" name="q5" value="b"> b) Centro Comercial</label>
+                </fieldset>
+
+                <div class="survey-actions">
+                    <button type="button" id="check-survey-btn" class="cta-btn">Verificar respuestas</button>
+                </div>
+
+                <div id="survey-result" aria-live="polite" style="margin-top:1rem;"></div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>Centro de Arte Contemporáneo - Quito</p>
+            <p>© 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Reemplazar la miniatura por el iframe solo cuando el usuario haga clic (mejor control de la portada)
+            (function setupYouTubeThumb() {
+                const vc = document.querySelector('.video-container[data-video-id]');
+                if (!vc) return;
+                const videoId = vc.getAttribute('data-video-id');
+                const thumbBtn = vc.querySelector('.video-thumb');
+
+                function showFallback() {
+                    vc.innerHTML = '';
+                    const info = document.createElement('div');
+                    info.style.padding = '1rem';
+                    info.style.background = 'rgba(0,0,0,0.04)';
+                    info.style.borderRadius = '6px';
+                    info.innerHTML = `
+                        <p>El video no se pudo reproducir incrustado. Puedes verlo en YouTube:</p>
+                        <p><a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" rel="noopener noreferrer">Ver en YouTube</a></p>
+                    `;
+                    vc.appendChild(info);
+                }
+
+                function insertIframe(autoplay) {
+                    const isHttp = location.protocol === 'http:' || location.protocol === 'https:';
+                    let srcBase = 'https://www.youtube.com/embed/';
+                    let src = srcBase + videoId + '?rel=0' + (autoplay ? '&autoplay=1' : '');
+                    if (isHttp && location.origin) src += '&origin=' + encodeURIComponent(location.origin);
+
+                    const iframe = document.createElement('iframe');
+                    iframe.src = src;
+                    iframe.title = 'Video - CAC Quito';
+                    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                    iframe.allowFullscreen = true;
+                    iframe.loading = 'lazy';
+                    iframe.style.width = '100%';
+                    iframe.style.height = '100%';
+
+                    // Intentar insertar y comprobar carga
+                    let loadTimeout = setTimeout(() => {
+                        showFallback();
+                    }, 7000);
+
+                    iframe.addEventListener('load', function () {
+                        clearTimeout(loadTimeout);
+                    });
+                    iframe.addEventListener('error', function () {
+                        clearTimeout(loadTimeout);
+                        showFallback();
+                    });
+
+                    vc.innerHTML = '';
+                    vc.appendChild(iframe);
+                }
+
+                if (thumbBtn) {
+                    thumbBtn.addEventListener('click', function (e) {
+                        e.preventDefault();
+                        insertIframe(true);
+                    });
+                } else {
+                    // Si no hay miniatura, intentar insertar iframe directo
+                    insertIframe(false);
+                }
+            })();
+
+             const sections = document.querySelectorAll('main section');
+             const links = document.querySelectorAll('nav a');
+             const header = document.querySelector('header');
+
+             function showSection(id) {
+                 sections.forEach(section => {
+                     if (section.id === id) {
+                         section.style.display = 'block';
+                         requestAnimationFrame(() => section.classList.add('active'));
+                     } else {
+                         section.classList.remove('active');
+                         section.style.display = 'none';
+                     }
+                 });
+             }
+
+             const gallerySection = document.querySelector('#galeria');
+             const showGalleryBtn = document.querySelector('#show-gallery-btn');
+             const surveySection = document.querySelector('#encuesta');
+             const checkSurveyBtn = document.querySelector('#check-survey-btn');
+             const surveyResult = document.querySelector('#survey-result');
+
+             function hideGallery() {
+                 if (gallerySection) {
+                     gallerySection.style.display = 'none';
+                 }
+             }
+
+             function showGallery() {
+                 if (gallerySection) {
+                     gallerySection.style.display = 'block';
+                     gallerySection.scrollIntoView({ behavior: 'smooth' });
+                 }
+             }
+
+             links.forEach(link => {
+                 link.addEventListener('click', function (event) {
+                     event.preventDefault();
+                     const targetId = this.getAttribute('href').substring(1);
+                     showSection(targetId);
+                     hideGallery();
+                 });
+             });
+
+             // Survey verification logic
+             function getAnswer(name) {
+                 const el = document.querySelector(`input[name="${name}"]:checked`);
+                 return el ? el.value : null;
+             }
+
+             function checkSurvey() {
+                 const answers = {
+                     q1: 'b',
+                     q2: 'b',
+                     q3: 'b',
+                     q4: 'b',
+                     q5: 'a'
+                 };
+                 let correct = 0;
+                 for (const q in answers) {
+                     const a = getAnswer(q);
+                     if (a === answers[q]) correct++;
+                 }
+                 // Mensajes amigables y animados
+                 if (correct === 5) {
+                     surveyResult.classList.remove('error');
+                     surveyResult.classList.add('success');
+                     surveyResult.innerHTML = `¡Felicidades! 🎉 Todas las respuestas son correctas. <span style="display:block; font-weight:600; margin-top:.5rem">Puntaje: ${correct} / 5</span>`;
+                 } else {
+                     surveyResult.classList.remove('success');
+                     surveyResult.classList.add('error');
+                     surveyResult.innerHTML = `Tu puntaje: <strong>${correct} / 5</strong>. ¡Sigue intentándolo! 😊`;
+                 }
+                 if (surveySection) surveySection.scrollIntoView({ behavior: 'smooth' });
+             }
+
+             if (checkSurveyBtn) checkSurveyBtn.addEventListener('click', checkSurvey);
+
+             // Pequeña animación al seleccionar opciones
+             const inputs = document.querySelectorAll('#survey-form input[type="radio"]');
+             inputs.forEach(input => {
+                 input.addEventListener('change', function () {
+                     const name = this.name;
+                     document.querySelectorAll(`#survey-form input[name="${name}"]`).forEach(i => {
+                         if (i.checked) i.parentElement.classList.add('selected'); else i.parentElement.classList.remove('selected');
+                     });
+                 });
+             });
+
+             if (showGalleryBtn) {
+                 showGalleryBtn.addEventListener('click', function () {
+                     showGallery();
+                 });
+             }
+
+             showSection('home');
+
+             // Sticky header color change on scroll
+             window.addEventListener('scroll', function () {
+                 if (window.scrollY > 0) {
+                     header.classList.add('scrolled');
+                 } else {
+                     header.classList.remove('scrolled');
+                 }
+             });
+         });
+    </script>
+</body>
+</html>
